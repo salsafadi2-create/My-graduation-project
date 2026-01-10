@@ -219,72 +219,80 @@
     background-color: #fdfdfd; /* لون خلفية بسيط ليفصل الأقسام */
 }
 
-.carousel {
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1); /* ظل يعطي عمق للتصميم */
+  body {
+    font-family: 'Tajawal', sans-serif;
 }
 
-/* تنسيق الصور داخل الكاروزل */
-.carousel-inner img {
-    height: 500px; /* تحديد ارتفاع موحد للصور */
-    object-fit: cover; /* لضمان عدم تمدد الصورة بشكل سيء */
-    width: 100% !important; /* إجبار الصورة على ملء العرض */
+.hero-section {
+    height: 80vh;
+    /* خلفية تقنية ثابتة تحت الكاروزل */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=2000'); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-/* تنسيق أزرار التنقل (الأسهم) */
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
-    background-color: rgba(0, 210, 255, 0.5); /* لون أزرق شفاف يناسب طابع الـ AI */
-    border-radius: 50%;
-    padding: 20px;
-}
-
-.carousel-control-prev-icon:hover,
-.carousel-control-next-icon:hover {
-    background-color: #00d2ff; /* اللون يغمق عند التمرير */
-}
-
-/* تنسيق المؤشرات (النقاط في الأسفل) */
-.carousel-indicators [button] {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    margin: 0 5px;
-}
-
-.carousel-indicators .active {
-    background-color: #00d2ff !important; /* تمييز النقطة النشطة بلون المشروع */
-}
-.action-container {
+/* الصندوق الزجاجي الضبابي (Glassmorphism) */
+.glass-box {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(15px); /* هذا هو سر شكل موقع غايتك */
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    padding: 60px 40px;
     text-align: center;
-    padding: 40px 0;
-    background: #fdfdfd; /* نفس خلفية حاوية الكاروزل */
+    color: white;
+    width: 90%;
+    max-width: 750px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
 }
 
-.main-btn {
-    display: inline-block;
-    padding: 15px 40px;
+.main-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.sub-title {
     font-size: 1.2rem;
-    font-weight: 600;
-    color: #fff;
-    background: linear-gradient(45deg, #00d2ff, #9d50bb); /* تدرج ألوان تقني */
-    text-decoration: none;
-    border-radius: 50px; /* زوايا دائرية بالكامل */
-    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3);
-    transition: all 0.3s ease;
+    opacity: 0.9;
 }
 
-.main-btn i {
-    margin-left: 10px; /* مسافة للأيقونة */
+/* تنسيق الأزرار مثل الصورة التي أعجبتك */
+.btn-check {
+    background-color: #2d6a4f; /* اللون الأخضر الغامق */
+    color: white;
+    padding: 12px 35px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
 }
 
-.main-btn:hover {
-    transform: translateY(-3px); /* رفعة بسيطة عند المرور */
-    box-shadow: 0 8px 25px #00d2ff80;
-    color: #fff;
-    letter-spacing: 1px;
+.btn-check:hover {
+    background-color: #1b4332;
+    color: white;
 }
+
+.btn-outline-custom {
+    border: 1px solid white;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-outline-custom:hover {
+    background: white;
+    color: #2d6a4f;
+}
+
+
+
+
 
 .sub-text {
     margin-top: 15px;
